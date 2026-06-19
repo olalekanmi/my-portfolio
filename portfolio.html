@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edward — Video Editor & YouTube Channel Manager</title>
+<style>
+  :root{
+    --ink:#1c1b19;
+    --paper:#eef0ea;
+    --moss:#3f5b46;
+    --clay:#a85a3a;
+    --line:#cfd3c6;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    line-height:1.5;
+  }
+  .display{
+    font-family: "Futura", "Avenir Next", "Segoe UI", sans-serif;
+    letter-spacing:0.02em;
+  }
+  header{
+    padding: 5rem 6vw 4rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow{
+    font-family:"Futura","Avenir Next",sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.18em;
+    font-size:0.75rem;
+    color:var(--moss);
+    margin-bottom:1.2rem;
+  }
+  h1{
+    font-size:clamp(2.4rem, 6vw, 4.2rem);
+    font-weight:700;
+    max-width:14ch;
+    line-height:1.05;
+  }
+  .sub{
+    margin-top:1.4rem;
+    max-width:48ch;
+    font-size:1.15rem;
+    color:#444239;
+  }
+  main{
+    padding: 1rem 6vw 6rem;
+    max-width:1100px;
+    margin:0 auto;
+  }
+  .section-label{
+    font-family:"Futura","Avenir Next",sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.16em;
+    font-size:0.75rem;
+    color:var(--clay);
+    margin:4rem 0 1.5rem;
+    border-bottom:1px solid var(--line);
+    padding-bottom:0.8rem;
+  }
+  .case{
+    background:var(--card);
+    border:1px solid var(--line);
+    padding:2.2rem;
+    margin-bottom:1.8rem;
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+    gap:2rem;
+  }
+  .case.featured{
+    border-left:4px solid var(--moss);
+  }
+  .case h2{
+    font-size:1.6rem;
+    margin-bottom:0.3rem;
+  }
+  .case .meta{
+    font-family:"Futura","Avenir Next",sans-serif;
+    font-size:0.78rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--moss);
+    margin-bottom:1rem;
+  }
+  .case p{ color:#3a382f; margin-bottom:0.8rem; }
+  .tags{ display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1rem; }
+  .tag{
+    font-family:"Futura","Avenir Next",sans-serif;
+    font-size:0.7rem;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    border:1px solid var(--line);
+    padding:0.3rem 0.7rem;
+    color:#54523f;
+  }
+  .case a.visit{
+    display:inline-block;
+    margin-top:1rem;
+    font-family:"Futura","Avenir Next",sans-serif;
+    font-size:0.85rem;
+    text-decoration:none;
+    color:var(--clay);
+    border-bottom:1px solid var(--clay);
+  }
+  .case-num{
+    font-family:"Futura","Avenir Next",sans-serif;
+    font-size:3rem;
+    font-weight:700;
+    color:var(--line);
+    line-height:1;
+  }
+  @media (max-width:760px){
+    .case{ grid-template-columns: 1fr; }
+    .case-num{ font-size:2rem; }
+  }
+  footer{
+    padding:4rem 6vw;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  footer .eyebrow{ margin-bottom: 0.8rem; }
+  footer a{
+    color:var(--moss);
+    text-decoration:none;
+    border-bottom: 1px solid var(--moss);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Edward · Video Editor &amp; YouTube Channel Manager</div>
+  <h1 class="display">Channels built from a blank page to a real audience.</h1>
+  <p class="sub">I take projects from idea to upload — scripting, voiceover, editing, thumbnails, SEO, and the channel strategy that holds it all together.</p>
+</header>
+
+<main>
+
+  <div class="section-label">About</div>
+  <p style="max-width:62ch; font-size:1.05rem; color:#3a382f; margin-bottom:1rem;">
+    I'm Edward, a freelance video editor and YouTube channel manager. I work across CapCut and Canva to take projects from a blank page to a finished, published video — whether that's a single book trailer or a full channel built from the ground up.
+  </p>
+  <p style="max-width:62ch; font-size:1.05rem; color:#3a382f;">
+    My work spans health & wellness, Arabic-language content, and long-form historical storytelling — proof that I adapt the format and tone to whatever the channel needs, not a one-size-fits-all edit.
+  </p>
+
+  <div class="section-label">Selected Work</div>
+
+  <div class="case featured">
+    <div class="case-num">01</div>
+    <div>
+      <div class="meta">Channel · YouTube &amp; Substack — Full Edit + Strategy</div>
+      <h2>Stories Across Borders</h2>
+      <p>31 episodes edited for novelist and retired professor Ricardo Gómez, covering historical subjects from green-screen footage to documentary-style storytelling, including a deep-dive into the ancient city of Cahokia.</p>
+      <p>Handled the full post-production pipeline in CapCut, with Canva graphics throughout.</p>
+      <div class="tags">
+        <span class="tag">31 Videos Edited</span>
+        <span class="tag">Green Screen</span>
+        <span class="tag">Historical / Documentary</span>
+        <span class="tag">CapCut + Canva</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="case">
+    <div class="case-num">02</div>
+    <div>
+      <div class="meta">Channel · Built &amp; Managed From Scratch — Canada</div>
+      <h2>Salimat's Holistic Health</h2>
+      <p>Created the channel end to end: niche positioning, SEO and keyword strategy, video titles, scripts, voiceover, and full video production for every upload in the health and wellness space.</p>
+      <div class="tags">
+        <span class="tag">Channel Creation</span>
+        <span class="tag">SEO &amp; Keywords</span>
+        <span class="tag">Script + Voiceover</span>
+        <span class="tag">Health &amp; Wellness</span>
+      </div>
+      <a class="visit" href="https://www.youtube.com/@SalimatsHolisticHealth1" target="_blank">View channel →</a>
+    </div>
+  </div>
+
+  <div class="case">
+    <div class="case-num">03</div>
+    <div>
+      <div class="meta">Channel · Built &amp; Managed From Scratch — Canada</div>
+      <h2>AL-Azeem TV</h2>
+      <p>Built this Arabic-language channel from the ground up — every video, title, keyword, and SEO decision handled personally, from first upload onward.</p>
+      <div class="tags">
+        <span class="tag">Channel Creation</span>
+        <span class="tag">Arabic-Language Content</span>
+        <span class="tag">SEO &amp; Keywords</span>
+        <span class="tag">Full Production</span>
+      </div>
+      <a class="visit" href="https://www.youtube.com/@AL-AzeemTv" target="_blank">View channel →</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="eyebrow">Let's Work Together</div>
+  <p>For book trailers, channel management, or short-form content — <a href="mailto:youremail@example.com">get in touch</a></p>
+</footer>
+
+</body>
+</html>
